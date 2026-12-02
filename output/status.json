@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 12:36:12",
+  "updated_at": "2026-12-02 20:19:34",
   "repo": "aa3151036158/tvbox-config",
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "潇洒",
       "ok": false,
       "used_url": null,
-      "error": "HTTPSConnectionPool(host='9877.kstore.space', port=443): Max retries exceeded with url: /AnotherD/api.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='9877.kstore.space', port=443) at 0x711a1c71d550>, 'Connection to 9877.kstore.space timed out. (connect timeout=20)'))"
+      "error": "502 Server Error: Bad Gateway for url: https://9877.kstore.space/AnotherD/api.json"
     }
   ],
   "live_sources": [
